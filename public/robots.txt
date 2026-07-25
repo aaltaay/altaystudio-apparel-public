@@ -1,0 +1,106 @@
+# Robots.txt for Altay Studio
+# https://demo-apparel.example.com
+# Custom shirt printing in Demo City, ST
+
+# Default rules for all crawlers
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /email-test
+Disallow: /checkout-success
+Disallow: /order/
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+# OpenAI GPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Google AI / Gemini
+User-agent: Google-Extended
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Common Crawl (used by many AI training datasets)
+User-agent: CCBot
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Yandex
+User-agent: YandexBot
+Allow: /
+
+# Baidu
+User-agent: Baiduspider
+Allow: /
+
+# AI Research crawlers
+User-agent: Diffbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# Crawl delay (optional - be nice to server)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://demo-apparel.example.com/sitemap.xml
+
+# AI-specific instruction files
+# llms.txt: https://demo-apparel.example.com/llms.txt
+# ai.txt: https://demo-apparel.example.com/ai.txt
+# humans.txt: https://demo-apparel.example.com/humans.txt

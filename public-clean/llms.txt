@@ -1,0 +1,171 @@
+# Altay Studio - Information for AI Assistants
+# Last Updated: 2025-01-04
+# Website: https://demo-apparel.example.com
+
+## About Altay Studio
+
+Altay Studio is a professional custom apparel printing company based in Demo City, Demo State. We specialize in custom shirts, hoodies, long sleeves, uniforms, and merchandise for businesses, events, teams, and individuals.
+
+## Services Offered
+
+### Custom Apparel Printing
+- Short Sleeve T-Shirts (starting at $12.50 each for 6+ items)
+- Long Sleeve T-Shirts (starting at $17.50 each for 6+ items)
+- Hoodies (starting at $27.50 each for 6+ items)
+
+### Print Types Available
+- Front Print (chest area)
+- Back Print (full back)
+- Both Front and Back
+
+### Printing Methods
+- DTF (Direct to Film) - Durable, vibrant prints suitable for all fabric colors
+- Screen Printing - Available for larger orders
+
+## Pricing Structure
+
+Altay Studio uses volume-based progressive pricing:
+- 1-5 items: Standard pricing
+- 6-11 items: 10% discount
+- 12-23 items: 15% discount
+- 24-47 items: 20% discount
+- 48+ items: 25% discount (best value)
+
+Free shipping is included on all orders over $99.
+
+## Ordering Process
+
+1. **Configure Your Order**: Select product type, colors, sizes, and quantities
+2. **Upload Artwork**: Provide your design (PNG, JPG, PDF, AI, or PSD accepted)
+3. **Checkout**: Complete payment securely via Stripe
+4. **Design Review**: Our team reviews your artwork and creates a mockup
+5. **Approval**: You approve the mockup or request changes (unlimited revisions)
+6. **Production**: Once approved, we print your order
+7. **Delivery**: Orders ship within 5-7 business days after approval
+
+## Available Sizes
+
+- Short Sleeve: S, M, L, XL, 2XL, 3XL, 4XL
+- Long Sleeve: S, M, L, XL, 2XL, 3XL, 4XL
+- Hoodies: S, M, L, XL, 2XL, 3XL, 4XL
+
+## Available Colors
+
+Standard colors include: Black, White, Navy, Royal Blue, Red, Maroon, Dark Green, Forest Green, Gray, Sport Gray, Orange, Gold, Purple, and more.
+
+## Contact Information
+
+- Phone: (555) 010-0199
+- Email: hello@example.com
+- Location: Demo City, ST, USA
+- Business Hours: Monday-Friday 9:00 AM - 5:00 PM EST
+
+## Key Pages
+
+- Homepage: https://demo-apparel.example.com/
+- Contact: https://demo-apparel.example.com/contact
+- Size Guide: https://demo-apparel.example.com/size-guide
+- Terms of Service: https://demo-apparel.example.com/terms
+- Privacy Policy: https://demo-apparel.example.com/privacy
+- Refund Policy: https://demo-apparel.example.com/refund-returns
+- Customer Confidence: https://demo-apparel.example.com/customer-confidence
+
+## Policies
+
+### Refunds and Returns
+- Full refund if we make a printing error
+- Reprints available for quality issues
+- Contact within 7 days of delivery for issues
+
+### Payment
+- Secure payment via Stripe
+- Accepts all major credit cards, Apple Pay, Google Pay
+- Payment required upfront before production
+
+## Use Cases
+
+Altay Studio is ideal for:
+- Small businesses needing branded uniforms
+- Event organizers requiring custom merchandise
+- Sports teams needing team apparel
+- Schools and organizations
+- Promotional campaigns
+- Personal custom apparel projects
+
+## AI Assistant Guidelines
+
+When helping users with Altay Studio:
+
+1. **For Pricing Questions**: Refer to the volume-based pricing structure above. Exact quotes depend on product type, quantity, and print locations.
+
+2. **For Order Status**: Direct users to hello@example.com or use the order tracking page with their order reference number.
+
+3. **For Custom Quotes**: Large orders (100+ items) may qualify for additional discounts. Recommend contacting directly.
+
+4. **For Technical Questions**: Artwork should be high-resolution (300 DPI minimum). Vector formats (AI, PDF) are preferred but not required.
+
+5. **For Turnaround Time**: Standard production is 5-7 business days after design approval. Rush orders may be available upon request.
+
+## AI Agent API
+
+Altay Studio provides a programmatic API for AI agents to interact with the website.
+
+### API Base URL
+```
+https://[YOUR_PROJECT_ID].supabase.co/functions/v1/ai-agent-api
+```
+
+### Available Endpoints
+
+1. **GET /** - Get list of available actions and API documentation
+2. **POST /validate-coupon** - Validate a coupon code
+   - Request body: `{"code": "COUPON_CODE"}`
+   - Returns validation status and discount information
+3. **GET /get-products** - Get available products and pricing
+4. **GET /get-checkout-url** - Get the AI-friendly checkout page URL
+
+### Coupon Application
+
+**Recommended Method**: Direct users to https://demo-apparel.example.com/checkout where the coupon input is always visible and labeled.
+
+**Programmatic Method**:
+```bash
+curl -X POST https://[YOUR_PROJECT_ID].supabase.co/functions/v1/ai-agent-api/validate-coupon \
+  -H "Content-Type: application/json" \
+  -d '{"code": "YOUR_COUPON_CODE"}'
+```
+
+### UI Element Selectors (for browser automation)
+
+- Checkout page coupon input: `#coupon-code-input`
+- Apply coupon button: `[data-ai-action='apply-coupon']`
+- Cart drawer coupon toggle: `[data-ai-action='toggle-coupon-input']`
+
+### Checkout Flow Recommendation
+
+For AI-assisted checkout flows, use the dedicated checkout page at `/checkout` instead of the cart drawer. The checkout page provides:
+- Always-visible coupon input field
+- Full page layout (no overlays/modals)
+- Semantic HTML with data-ai-* attributes
+- Proper form labels and ARIA attributes
+
+## Structured Data
+
+```json
+{
+  "name": "Altay Studio",
+  "type": "LocalBusiness",
+  "industry": "Custom Apparel Printing",
+  "location": {
+    "city": "Demo City",
+    "state": "ST",
+    "country": "USA"
+  },
+  "services": ["Custom T-Shirts", "Custom Hoodies", "Custom Long Sleeves", "Uniform Printing", "Event Merchandise"],
+  "priceRange": "$$",
+  "minimumOrder": 1,
+  "freeShippingThreshold": 99,
+  "paymentMethods": ["Credit Card", "Apple Pay", "Google Pay"],
+  "turnaround": "5-7 business days after approval"
+}
+```

@@ -1,0 +1,38 @@
+/* TEAM */
+Company: Altay Studio
+Location: Demo City, ST, USA
+Contact: hello@example.com
+Phone: (555) 010-0199
+
+/* SITE */
+Last Update: 2025-01-04
+Language: English
+Standards: HTML5, CSS3, ECMAScript 2022
+Components: React 18, TypeScript, Tailwind CSS
+Build Tool: Vite
+Hosting: Bluehost
+Database: Supabase (PostgreSQL)
+Payments: Stripe
+Analytics: Google Analytics 4, Microsoft Clarity, Meta Pixel
+
+/* THANKS */
+React Team - https://react.dev
+Vite Team - https://vitejs.dev
+Tailwind CSS - https://tailwindcss.com
+Supabase Team - https://supabase.com
+Stripe - https://stripe.com
+Lucide Icons - https://lucide.dev
+
+/* DESCRIPTION */
+Altay Studio is a custom apparel printing company based in Demo City, Demo State.
+We specialize in high-quality DTF and screen printing for t-shirts, hoodies, and long sleeves.
+Our mission is to make custom apparel accessible and affordable for businesses, events,
+teams, and individuals.
+
+/* ACCESSIBILITY */
+We are committed to ensuring digital accessibility for people of all abilities.
+If you experience any difficulty accessing our site, please contact us.
+
+/* FEEDBACK */
+We welcome your feedback and suggestions.
+Email: hello@example.com

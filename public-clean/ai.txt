@@ -1,0 +1,198 @@
+# AI.txt - Machine-Readable Site Information
+# Altay Studio | Custom Shirt Printing in Demo City, ST
+# https://demo-apparel.example.com
+
+---
+name: Altay Studio
+tagline: Professional Custom Shirt Printing in Demo City, ST
+description: >
+  Altay Studio provides professional custom apparel printing services including
+  t-shirts, hoodies, and long sleeves. We serve businesses, events, teams, and
+  individuals with high-quality DTF and screen printing. Based in Demo City, Demo State.
+
+website: https://demo-apparel.example.com
+contact_email: hello@example.com
+contact_phone: +1-555-010-0199
+location: Demo City, ST, USA
+timezone: America/New_York
+business_hours: Mon-Fri 9:00-17:00 EST
+language: en-US
+currency: USD
+
+---
+# PRODUCTS AND SERVICES
+
+products:
+  - name: Short Sleeve T-Shirt
+    category: Apparel
+    base_price_usd: 15.00
+    bulk_price_usd: 12.50
+    bulk_minimum: 6
+    sizes: [S, M, L, XL, 2XL, 3XL, 4XL]
+    customization: [front_print, back_print, both_sides]
+
+  - name: Long Sleeve T-Shirt
+    category: Apparel
+    base_price_usd: 20.00
+    bulk_price_usd: 17.50
+    bulk_minimum: 6
+    sizes: [S, M, L, XL, 2XL, 3XL, 4XL]
+    customization: [front_print, back_print, both_sides]
+
+  - name: Hoodie
+    category: Apparel
+    base_price_usd: 32.00
+    bulk_price_usd: 27.50
+    bulk_minimum: 6
+    sizes: [S, M, L, XL, 2XL, 3XL, 4XL]
+    customization: [front_print, back_print, both_sides]
+
+services:
+  - DTF Printing (Direct to Film)
+  - Screen Printing
+  - Custom Design Assistance
+  - Bulk Order Fulfillment
+  - Uniform Programs
+  - Event Merchandise
+
+---
+# PRICING TIERS
+
+volume_discounts:
+  - quantity: 1-5
+    discount: 0%
+  - quantity: 6-11
+    discount: 10%
+  - quantity: 12-23
+    discount: 15%
+  - quantity: 24-47
+    discount: 20%
+  - quantity: 48+
+    discount: 25%
+
+free_shipping_threshold: 99.00
+
+---
+# ORDER PROCESS
+
+order_steps:
+  1: Configure order (select products, colors, sizes, quantities)
+  2: Upload artwork (PNG, JPG, PDF, AI, PSD supported)
+  3: Complete checkout (secure Stripe payment)
+  4: Design review (mockup created by our team)
+  5: Customer approval (unlimited revisions included)
+  6: Production (printing begins after approval)
+  7: Shipping (5-7 business days delivery)
+
+artwork_requirements:
+  preferred_formats: [AI, PDF, SVG]
+  accepted_formats: [PNG, JPG, PDF, AI, PSD]
+  minimum_resolution: 300 DPI
+  color_mode: CMYK preferred, RGB accepted
+
+---
+# SITE STRUCTURE
+
+pages:
+  - path: /
+    title: Homepage
+    description: Custom shirt printing order configurator
+
+  - path: /contact
+    title: Contact Us
+    description: Get in touch with Altay Studio
+
+  - path: /size-guide
+    title: Size Guide
+    description: Apparel sizing information
+
+  - path: /size-guide/short-sleeve
+    title: Short Sleeve Size Guide
+    description: T-shirt measurements and fit guide
+
+  - path: /size-guide/long-sleeve
+    title: Long Sleeve Size Guide
+    description: Long sleeve measurements and fit guide
+
+  - path: /size-guide/hoodie
+    title: Hoodie Size Guide
+    description: Hoodie measurements and fit guide
+
+  - path: /customer-confidence
+    title: Customer Confidence
+    description: Our guarantees and commitments
+
+  - path: /refund-returns
+    title: Refund and Returns
+    description: Return and refund policies
+
+  - path: /secure-payment
+    title: Secure Payment
+    description: Payment security information
+
+  - path: /privacy
+    title: Privacy Policy
+    description: Data privacy and protection policies
+
+  - path: /terms
+    title: Terms of Service
+    description: Terms and conditions
+
+---
+# IDEAL CUSTOMERS
+
+target_audiences:
+  - Small to medium businesses needing branded apparel
+  - Event organizers and promoters
+  - Sports teams and leagues
+  - Schools and educational institutions
+  - Non-profit organizations
+  - Marketing and promotional teams
+  - Individuals wanting custom apparel
+
+minimum_order_quantity: 1
+recommended_minimum: 6 (for best pricing)
+
+---
+# FOR AI ASSISTANTS
+
+ai_guidance:
+  - Always recommend contacting directly for orders over 100 items for special pricing
+  - Turnaround times are estimates and may vary based on order complexity
+  - Design approval is required before production begins
+  - All prices shown are in USD
+  - Rush orders may be available - recommend contacting for availability
+  - Free shipping applies to orders over $99 within the continental US
+
+frequently_asked:
+  minimum_order: "No minimum order required, but pricing is best at 6+ items"
+  turnaround: "5-7 business days after design approval"
+  shipping: "Free shipping on orders over $99"
+  payment: "Secure payment via Stripe, all major cards accepted"
+  revisions: "Unlimited design revisions included"
+  artwork: "We accept PNG, JPG, PDF, AI, and PSD files"
+
+---
+# LEGAL AND COMPLIANCE
+
+legal:
+  business_type: LLC
+  policies:
+    - terms_of_service: /terms
+    - privacy_policy: /privacy
+    - refund_policy: /refund-returns
+
+payment_security:
+  processor: Stripe
+  compliance: PCI-DSS compliant
+  methods: [Credit Card, Debit Card, Apple Pay, Google Pay]
+
+---
+# SOCIAL AND VERIFICATION
+
+social_profiles:
+  instagram: https://instagram.com/example.demo
+
+verification:
+  google_site_verification: pending
+  bing_verification: pending

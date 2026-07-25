@@ -1,0 +1,7 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "https://[YOUR_PROJECT_ID].supabase.co/functions/v1/sitemap" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

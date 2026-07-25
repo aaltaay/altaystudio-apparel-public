@@ -1,0 +1,12 @@
+# Security Policy for Altay Studio
+# https://demo-apparel.example.com
+
+Contact: mailto:hello@example.com
+Preferred-Languages: en
+Canonical: https://demo-apparel.example.com/.well-known/security.txt
+Expires: 2026-01-04T00:00:00.000Z
+
+# If you discover a security vulnerability, please report it to us.
+# We appreciate your help in keeping our platform safe.
+
+Policy: https://demo-apparel.example.com/terms

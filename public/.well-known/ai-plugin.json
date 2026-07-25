@@ -1,0 +1,61 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Altay Studio",
+  "name_for_model": "altay_studio",
+  "description_for_human": "Custom shirt printing in Demo City, ST. Order custom t-shirts, hoodies, and long sleeves with your designs.",
+  "description_for_model": "Altay Studio is a custom apparel printing company in Demo City, ST. They print custom t-shirts (starting $12.50), long sleeves (starting $17.50), and hoodies (starting $27.50) with volume discounts for bulk orders. They use DTF and screen printing methods. Order process: configure order, upload artwork, checkout, approve mockup, receive printed items in 5-7 business days. Free shipping over $99. Contact: hello@example.com, phone: (555) 010-0199.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://demo-apparel.example.com/.well-known/openapi.yaml"
+  },
+  "logo_url": "https://demo-apparel.example.com/favicon.svg",
+  "contact_email": "hello@example.com",
+  "legal_info_url": "https://demo-apparel.example.com/terms",
+  "ai_actions": {
+    "checkout_page": "https://demo-apparel.example.com/checkout",
+    "api_base": "https://[YOUR_PROJECT_ID].supabase.co/functions/v1/ai-agent-api",
+    "available_endpoints": [
+      {
+        "method": "GET",
+        "path": "/",
+        "description": "Get list of available AI agent actions"
+      },
+      {
+        "method": "POST",
+        "path": "/validate-coupon",
+        "description": "Validate a coupon code",
+        "request_body": {
+          "code": "string"
+        }
+      },
+      {
+        "method": "GET",
+        "path": "/get-products",
+        "description": "Get available products and pricing"
+      },
+      {
+        "method": "GET",
+        "path": "/get-checkout-url",
+        "description": "Get the AI-friendly checkout page URL"
+      }
+    ]
+  },
+  "ai_guidance": {
+    "coupon_application": {
+      "preferred_method": "Direct user to https://demo-apparel.example.com/checkout where coupon input is always visible",
+      "programmatic_method": "POST to /functions/v1/ai-agent-api/validate-coupon with {\"code\": \"COUPON_CODE\"}",
+      "ui_elements": {
+        "checkout_page_input_id": "coupon-code-input",
+        "checkout_page_apply_button": "[data-ai-action='apply-coupon']",
+        "cart_drawer_toggle": "[data-ai-action='toggle-coupon-input']"
+      }
+    },
+    "checkout_flow": {
+      "recommended": "Use /checkout page instead of cart drawer for AI interactions",
+      "reason": "Full page layout with always-visible coupon input is more accessible"
+    }
+  }
+}
